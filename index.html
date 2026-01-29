@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sunshine Bliss</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h2>YAY! It’s BOGO</h2>
+
+    <!-- 1 UNIT -->
+    <div class="card" onclick="selectPlan(1)">
+      <div class="card-header">
+        <input type="radio" name="plan" id="plan1" />
+        <div>
+          <strong>1 Unit</strong>
+          <span class="tag">10% Off</span>
+          <div class="sub">Standard Price</div>
+        </div>
+        <div class="price">
+          <strong>$10.00 USD</strong>
+          <del>$24.00 USD</del>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2 UNIT (DEFAULT SELECTED) -->
+    <div class="card active" onclick="selectPlan(2)">
+      <div class="badge">MOST POPULAR</div>
+
+      <div class="card-header">
+        <input type="radio" name="plan" id="plan2" checked />
+        <div>
+          <strong>2 Unit</strong>
+          <span class="tag">20% Off</span>
+        </div>
+        <div class="price">
+          <strong>$18.00 USD</strong>
+          <del>$24.00 USD</del>
+        </div>
+      </div>
+
+      <div class="expand">
+        <div class="row">
+          <span>#1</span>
+          <div class="option-col">
+            <label>Size</label>
+            <select>
+              <option>S</option>
+              <option>M</option>
+              <option>L</option>
+            </select>
+          </div>
+          <div class="option-col">
+            <label>Colour</label>
+            <select>
+              <option>Black</option>
+              <option>Red</option>
+              <option>Pink</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="row">
+          <span>#2</span>
+          <div class="option-col">
+            <label>Size</label>
+            <select>
+              <option>S</option>
+              <option>M</option>
+              <option>L</option>
+            </select>
+          </div>
+          <div class="option-col">
+            <label>Colour</label>
+            <select>
+              <option>Black</option>
+              <option>Red</option>
+              <option>Pink</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3 UNIT -->
+    <div class="card" onclick="selectPlan(3)">
+      <div class="card-header">
+        <input type="radio" name="plan" id="plan3" />
+        <div>
+          <strong>3 Unit</strong>
+          <span class="tag">30% Off</span>
+        </div>
+        <div class="price">
+          <strong>$24.00 USD</strong>
+          <del>$24.00 USD</del>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <span class="free">Free Delivery</span>
+      <span class="total">Total : $18.00 USD</span>
+    </div>
+
+    <button class="btn">+ Add to Cart</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
